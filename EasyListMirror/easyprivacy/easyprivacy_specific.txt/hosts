@@ -233,6 +233,7 @@ dd.g2.com
 dd.nytimes.com
 dd.reuters.com
 dd.viator.com
+dd.vinted.lt
 ddome-tag.blablacar.com
 discover-metrics.cloud.seek.com.au
 dls-account.di.atlas.samsung.com
@@ -391,6 +392,7 @@ jfapiprod.optimonk.com
 jumbo.zomato.com
 jzq915.playmobil.com
 k.qwant.com
+k7v3q2.vinted.com
 kape.dataplane.rudderstack.com
 kinesis.us-east-1.analytics.edmentum.com
 kqefj.clearstem.com
@@ -414,6 +416,7 @@ logger.nerdwallet.com
 logger007.cam4.com
 logging.api.intuit.com
 loglady.kiwi.com
+logs-ingress.svc.vinted.com
 logs.hotstar.com
 logs.naukri.com
 logs.netflix.com
@@ -438,6 +441,7 @@ mdt.crateandbarrel.com
 megatron.igraal.com
 metis.truecaller.com
 metrics-a.wbx2.com
+metrics-ingress-web.svc.vinted.com
 metrics.audius.co
 metrics.bangbros.com
 metrics.camsoda.com
@@ -454,6 +458,7 @@ metrics.spkt.io
 metrics.syf.com
 metrics.ted.com
 metrics.th.gl
+metrics.vinted.lt
 metricsishare.rediff.com
 mi.grubhub.com
 midas.chase.com
